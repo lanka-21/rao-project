@@ -1,0 +1,7 @@
+openai
+faster-whisper
+SpeechRecognition
+pyttsx3
+pyaudio
+
+
